@@ -1,3 +1,4 @@
 Model,MAE (TWh),RMSE (TWh),MAPE (%)
-Holt's Linear Trend,2115.65,3158.97,1.35
-"ARIMA(1,1,1)",2087.76,3045.27,1.33
+ARIMA,1988.89,2365.44,1.38
+Drift benchmark,1988.89,2365.44,1.38
+Holt,5421.58,6189.7,3.73
