@@ -251,7 +251,7 @@ elif view == "Prediction":
                 "growth_lag2": growth_lag2 / 100.0,
                 "log_population": np.log(population),
                 "log_gdp": np.log(gdp),
-                "pop_growth": pop_growth / 100.0,
+                "population_growth": pop_growth / 100.0,
                 "gdp_growth": gdp_growth / 100.0,
                 "gdp_filled": gdp_filled,
             }])
