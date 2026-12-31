@@ -25,6 +25,7 @@ st.markdown("""
         padding: 12px 16px;
         border-radius: 8px;
     }
+    div[data-testid="stMetricValue"] { font-size: 1.5rem; }
     </style>
 """, unsafe_allow_html=True)
 
@@ -364,7 +365,10 @@ elif view == "Projection":
                 f"{diff_pct:+.2f}% vs. Baseline" if selected_col != "baseline" else "Reference Scenario"
             )
         with k2:
-            st.metric(f"95% Confidence Range ({final_year})", f"{final_row['lower_95']:,.0f} – {final_row['upper_95']:,.0f} TWh")
+            st.metric(
+                f"Baseline 95% CI ({final_year}, TWh)",
+                f"{final_row['lower_95']:,.0f} – {final_row['upper_95']:,.0f}"
+            )
         with k3:
             st.metric("Forecast Horizon", f"{int(df_proj['year'].min())}–{final_year} ({len(df_proj)} years)")
 
